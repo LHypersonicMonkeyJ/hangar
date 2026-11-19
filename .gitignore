@@ -1,0 +1,19 @@
+# Build output
+build/
+build-*/
+cmake-build-*/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs and generated plots
+*.ulg
+logs/
+plots/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store

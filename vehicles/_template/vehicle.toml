@@ -1,0 +1,37 @@
+# Vehicle config: the single source of truth for this vehicle's numbers.
+#
+# Units are SI (m, kg, s, N, rad) unless the key name says otherwise:
+# `_deg` is degrees, `_hz` is hertz, `_mah` is milliamp-hours.
+# Vectors are [x, y, z] in the body FRD frame (x forward, y right, z down),
+# measured from the vehicle reference point. See docs/conventions.md.
+# A value of 0.0 with a "TBD" comment is a placeholder.
+
+[vehicle]
+name = "template"                       # same as the folder name
+type = "TBD"                            # picks allocation and sim models, e.g. "jet_vane_lander", "quadrotor"
+flight_controller = "pixhawk_6c_mini"   # hardware/flight_controllers/<this>.md
+
+[mass]
+mass = 0.0                              # kg, TBD: all-up weight including battery
+cg_frd = [0.0, 0.0, 0.0]                # m, centre of gravity from the reference point
+inertia_frd = [                         # kg·m², about the centre of gravity
+  [0.0, 0.0, 0.0],
+  [0.0, 0.0, 0.0],
+  [0.0, 0.0, 0.0],
+]
+
+[battery]
+cells = 0                               # TBD: number of LiPo cells in series (e.g. 6 for "6S")
+capacity_mah = 0                        # TBD
+
+# One [[actuator]] block per motor, fan or servo. `output` names the
+# flight-controller port, e.g. "AUX1" or "MAIN3" (see wiring.md).
+[[actuator]]
+kind = "TBD"                            # e.g. "edf", "motor", "servo"
+name = "TBD"
+output = "TBD"
+protocol = "TBD"                        # "dshot600" (AUX only on the 6C Mini) or "pwm"
+part = "TBD"                            # hardware/<folder>/<part>.md
+
+[control]
+# Gains go here once there is a controller to tune.

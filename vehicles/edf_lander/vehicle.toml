@@ -1,0 +1,52 @@
+# EDF jet-vane lander: vehicle config, the single source of truth for its numbers.
+#
+# Units are SI (m, kg, s, N, rad) unless the key name says otherwise:
+# `_deg` is degrees, `_hz` is hertz, `_mah` is milliamp-hours.
+# Vectors are [x, y, z] in the body FRD frame (x forward, y right, z down),
+# measured from the vehicle reference point. See docs/conventions.md.
+# A value of 0.0 with a "TBD" comment waits for the sizing study (plan.md).
+
+[vehicle]
+name = "edf_lander"
+type = "jet_vane_lander"
+flight_controller = "pixhawk_6c_mini"
+
+[mass]
+mass = 0.0                              # kg, TBD sizing study
+cg_frd = [0.0, 0.0, 0.0]                # m
+inertia_frd = [                         # kg·m², about the centre of gravity, TBD
+  [0.0, 0.0, 0.0],
+  [0.0, 0.0, 0.0],
+  [0.0, 0.0, 0.0],
+]
+
+[battery]
+cells = 0                               # TBD sizing study
+capacity_mah = 0                        # TBD sizing study
+
+# Fans: one block per EDF. The count comes from the sizing study; copy this
+# block once per fan (fan_0, fan_1, ...). ESCs go on AUX 1-4 for DShot.
+[[actuator]]
+kind = "edf"
+name = "fan_0"
+output = "AUX1"
+protocol = "dshot600"
+position_frd = [0.0, 0.0, 0.0]          # m, TBD: fan centre
+thrust_axis_frd = [0.0, 0.0, -1.0]      # fan blows down (+z), so it pushes the vehicle up (-z)
+part = "TBD"
+
+# Vanes: one block per vane. Vane servos go on MAIN (PWM).
+[[actuator]]
+kind = "vane"
+name = "vane_0a"
+fan = "fan_0"                           # the fan whose exhaust this vane sits in
+output = "MAIN1"
+protocol = "pwm"
+rate_hz = 50                            # raise only if the chosen servo accepts it
+position_frd = [0.0, 0.0, 0.0]          # m, TBD: centre of the vane's pressure
+hinge_axis_frd = [1.0, 0.0, 0.0]        # vane turns about this axis
+max_deflection_deg = 0.0                # TBD: mechanical limit either side of centre
+part = "TBD"
+
+[control]
+# Gains go here once there is a controller to tune.
