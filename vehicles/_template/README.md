@@ -2,7 +2,7 @@
 
 How to start a new vehicle: copy this folder to `vehicles/<name>/` (snake_case),
 then fill in each file. Add the vehicle to the table in the top-level
-`README.md` and give it a section in `plan.md`.
+`README.md` and give it a section in `docs/plans/plan.md`.
 
 One or two sentences here: what the vehicle is and how it flies.
 

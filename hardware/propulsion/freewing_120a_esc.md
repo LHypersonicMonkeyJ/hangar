@@ -92,7 +92,7 @@ checked in sizing step 8b.
 
 - **PWM, not DShot.** No digital throttle and no RPM feedback. The repo's
   output plan assumed DShot (`docs/px4_notes.md`); this ESC works on any
-  PWM output instead. Whether to keep it is an open question in `plan.md`.
+  PWM output instead. Whether to keep it is an open question in `docs/plans/plan.md`.
 - **Automatic cell count can be wrong.** In "auto" the ESC counts cells as
   pack voltage ÷ 3.7 V. A part-used 8S pack at 3.5 V per cell reads
   28.0 / 3.7 ≈ 7.6, so the count, and with it the low-voltage cutoff, can

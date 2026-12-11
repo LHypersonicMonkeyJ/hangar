@@ -59,7 +59,7 @@ duct wall and the tail cone.
 ## Worked numbers
 
 These follow from the specs above. They are inputs to the sizing study
-(`plan.md`, "EDF lander").
+(`docs/plans/plan.md`, "EDF lander").
 
 **Electrical power at full throttle.** P = V × I, where V is battery voltage
 and I is current. At 29.6 V and the middle current 115 A:

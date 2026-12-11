@@ -14,7 +14,7 @@ saved reports in `results/`.
 | [`controllability/`](controllability/) | Can the fan and vanes control every axis at hover, with margin, across throttle? | [`controllability.md`](controllability/controllability.md) |
 
 Shared models: [`vane_model.py`](vane_model.py) (jet-vane force and the
-effectiveness matrix). The EDF sizing study (`plan.md`, step 2) will also
+effectiveness matrix). The EDF sizing study (`docs/plans/plan.md`, step 2) will also
 reuse it.
 
 ## Rules for a study

@@ -112,7 +112,7 @@ Status: [x] done · [ ] to do · [~] in progress
 
   **Step 2: tool and inputs.** The study code, with nothing sized yet.
   Detailed plan for 2b–2d, waiting for approval:
-  [`docs/plans/sizing_step2.md`](docs/plans/sizing_step2.md).
+  [`docs/plans/sizing_step2.md`](sizing_step2.md).
   - [x] 2a. `tools/requirements.txt`: `tomli` for Python < 3.11, `pytest`,
         plus `numpy` and `scipy` (landed with the controllability study,
         2026-12-09).
@@ -242,6 +242,9 @@ Status: [x] done · [ ] to do · [~] in progress
 
 ## Decision log
 
+- 2026-12-10 — **Plans live in `docs/plans/`.** This running plan moved from
+  the repo root to `docs/plans/plan.md`; each detailed plan for upcoming work
+  gets its own file next to it (first: `sizing_step2.md`).
 - 2026-12-10 — **Vendor documents stay out of the repo.** Manuals,
   drawings and datasheets are the maker's copyright, and this repo is public
   (MIT). Keep local copies next to the notes and list them in `.gitignore`.

@@ -15,8 +15,8 @@ lander on a Pixhawk 6C Mini running PX4. Folder map: `README.md`.
 - Write docs in plain words: a short intro per section, define every symbol,
   include worked numbers.
 - Commit only when asked. Commit directly on `main`.
-- Keep `plan.md` current: tick items when they land, add new ones as they
-  come up.
+- Keep `docs/plans/plan.md` current: tick items when they land, add new ones
+  as they come up.
 
 ## Rules
 

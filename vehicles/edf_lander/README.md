@@ -32,7 +32,7 @@ has no DShot), vane servos on MAIN (PWM). The reasons are in `docs/px4_notes.md`
 
 ## Open questions
 
-- Keep the PWM ESC, or switch to a DShot ESC with RPM telemetry? (`plan.md`)
+- Keep the PWM ESC, or switch to a DShot ESC with RPM telemetry? (`docs/plans/plan.md`)
 - How many vanes per fan, and how much torque do they give?
 - Battery size for a useful hover time.
 - PX4 allocation for the vanes: see `docs/px4_notes.md`.

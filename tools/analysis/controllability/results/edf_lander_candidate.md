@@ -11,7 +11,7 @@ part 2. Then check that the numbers in part 1 still match it.
 
 **Every input is an estimate.** The layout is a first guess for trying out
 the tool, not a design. The numbers will move once the bench checks in
-`plan.md` (step 9) replace the estimates.
+`docs/plans/plan.md` (step 9) replace the estimates.
 
 ---
 
@@ -288,7 +288,7 @@ In order: cheapest and most certain first.
    - **Give roll and pitch priority over yaw when the vanes saturate.** A
      heading swing is tolerable; losing roll or pitch is not. PX4's
      allocator needs checking for this with jet vanes (open question in
-     `plan.md`).
+     `docs/plans/plan.md`).
 3. **Cheap hardware changes, if 1 and 2 are not enough:**
    - **A longer vane chord,** for example 40 → 60 mm, gives 1.5× authority.
      The span is already the full 25 mm between the tail cone and the duct

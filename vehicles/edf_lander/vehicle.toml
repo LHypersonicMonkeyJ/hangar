@@ -4,7 +4,7 @@
 # `_deg` is degrees, `_hz` is hertz, `_mah` is milliamp-hours.
 # Vectors are [x, y, z] in the body FRD frame (x forward, y right, z down),
 # measured from the vehicle reference point. See docs/conventions.md.
-# A value of 0.0 with a "TBD" comment waits for the sizing study (plan.md).
+# A value of 0.0 with a "TBD" comment waits for the sizing study (docs/plans/plan.md).
 
 [vehicle]
 name = "edf_lander"

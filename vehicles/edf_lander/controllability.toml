@@ -4,8 +4,9 @@
 #
 # EVERY NUMBER HERE IS AN ESTIMATE unless its comment says otherwise. It is a
 # candidate layout to try the tool on, not a design: the sizing study
-# (plan.md, steps 3–5) replaces these numbers, and once vehicle.toml holds the
-# real ones (step 8d) the tool can read that file instead.
+# (docs/plans/plan.md, steps 3–5) replaces these numbers, and once
+# vehicle.toml holds the real ones (step 8d) the tool can read that file
+# instead.
 #
 # Same layout and units as vehicle.toml: SI, body FRD (x forward, y right,
 # z down), positions from the vehicle reference point. `_deg` and `_rpm`
@@ -18,7 +19,7 @@ name = "edf_lander"
 g = 9.81                                # m/s²
 
 [mass]
-mass = 2.14                             # kg, estimate: plan.md step 4 worked example (4000 mAh)
+mass = 2.14                             # kg, estimate: docs/plans/plan.md step 4 worked example (4000 mAh)
 cg_frd = [0.0, 0.0, 0.0]                # m, reference point placed at the CG
 inertia_frd = [                         # kg·m², estimate: solid cylinder, radius 0.10 m, height 0.30 m
   [0.0214, 0.0,    0.0],                # I_xx = m·(3r² + h²)/12
@@ -77,8 +78,8 @@ lift_slope = 2.5
 max_deflection_deg = 15.0
 
 [requirements]
-cg_offset = 0.01                        # m, plan.md step 2b
-torque_margin = 1.5                     # plan.md step 2b
-spool_time = 0.2                        # s, hover to full; estimate in the 0.1–0.3 s range (plan.md open questions), bench step 9d
+cg_offset = 0.01                        # m, docs/plans/plan.md step 2b
+torque_margin = 1.5                     # docs/plans/plan.md step 2b
+spool_time = 0.2                        # s, hover to full; estimate in the 0.1–0.3 s range (docs/plans/plan.md open questions), bench step 9d
 swirl_torque_full = 0.1                 # N·m, guess until the yaw bench test (step 9e)
 thrust_fractions = [0.3, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]

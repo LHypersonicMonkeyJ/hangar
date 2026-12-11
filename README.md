@@ -23,8 +23,7 @@ Pixhawk 6C Mini running PX4.
 | `tools/` | Python: sizing studies, log reading and plotting. Engineering studies (first: controllability) in `tools/analysis/`. |
 | `hardware/` | Parts more than one vehicle may use: flight controllers, fans, ESCs, servos. Specs, pinouts and measured data. |
 | `vehicles/<name>/` | One folder per vehicle: `vehicle.toml` (all its numbers), wiring, parts list, notes, CAD. Start a new one by copying `vehicles/_template/`. |
-| `docs/` | Conventions (units, frames, quaternions), PX4 notes, and detailed plans for upcoming work in `docs/plans/`. |
-| `plan.md` | Running plan: what's done, next and open, plus a decision log. |
+| `docs/` | Conventions (units, frames, quaternions) and PX4 notes. `docs/plans/`: the running plan (`plan.md`: what's done, next and open, plus a decision log) and detailed plans for upcoming work. |
 
 ## Where things go
 

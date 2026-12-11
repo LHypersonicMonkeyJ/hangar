@@ -2,7 +2,7 @@
 
 **Status: waiting for approval** (written 2026-12-10). Nothing in this plan
 has been built yet. Once it is approved and lands, tick 2b–2d in
-[`plan.md`](../../plan.md) and mark this page as done.
+[`docs/plans/plan.md`](plan.md) and mark this page as done.
 
 Step 2 builds the sizing tool and its inputs, and sizes nothing yet. The tool
 only reproduces the Step 1 worked numbers for the fan (power, speed, exit
@@ -94,18 +94,18 @@ There are two kinds, as in the controllability tests:
 
 - **`tools/analysis/README.md`:** add the study to the table and add its
   run command.
-- **`plan.md`:** tick 2a–2d when they land, and fix the wording of 2c and 2d
-  to the folder layout.
+- **`docs/plans/plan.md`:** tick 2a–2d when they land, and fix the wording
+  of 2c and 2d to the folder layout.
 
 ## Decision to make before starting
 
-**Where step 8c's write-up goes.** `plan.md` step 8c says to write
+**Where step 8c's write-up goes.** `docs/plans/plan.md` step 8c says to write
 `vehicles/edf_lander/sizing.md`. The suggestion is to use the same pattern as
 controllability instead:
 - the method in `tools/analysis/edf_sizing/edf_sizing.md`;
 - the lander's results in `tools/analysis/edf_sizing/results/edf_lander.md`.
 
-If agreed, change 8c in `plan.md` when this lands.
+If agreed, change 8c in `docs/plans/plan.md` when this lands.
 
 ## How it will be checked
 

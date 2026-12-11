@@ -5,7 +5,7 @@ sheet; [`vehicle.toml`](vehicle.toml) stays the single source of truth for the
 numbers that code and PX4 read. When a total here changes, copy it there.
 
 The core parts are chosen: one EDF, its ESC, an 8S battery and the flight
-controller. The sizing study (`plan.md`, "EDF lander") works out the rest;
+controller. The sizing study (`docs/plans/plan.md`, "EDF lander") works out the rest;
 most other entries are TBD until then.
 
 ## Parts list
