@@ -25,15 +25,16 @@ cells = 0                               # TBD sizing study
 capacity_mah = 0                        # TBD sizing study
 
 # Fans: one block per EDF. The count comes from the sizing study; copy this
-# block once per fan (fan_0, fan_1, ...). ESCs go on AUX 1-4 for DShot.
+# block once per fan (fan_0, fan_1, ...). The lander has one fan. Its ESC
+# (Freewing 120 A) takes PWM only; AUX 1 keeps the option of a DShot ESC later.
 [[actuator]]
 kind = "edf"
 name = "fan_0"
 output = "AUX1"
-protocol = "dshot600"
+protocol = "pwm"                        # Freewing 120 A ESC: no DShot
 position_frd = [0.0, 0.0, 0.0]          # m, TBD: fan centre
 thrust_axis_frd = [0.0, 0.0, -1.0]      # fan blows down (+z), so it pushes the vehicle up (-z)
-part = "TBD"
+part = "freewing_90mm_8s"               # hardware/propulsion/; ESC: freewing_120a_esc
 
 # Vanes: one block per vane. Vane servos go on MAIN (PWM).
 [[actuator]]

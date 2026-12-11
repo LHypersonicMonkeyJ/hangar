@@ -17,3 +17,8 @@ plots/
 .vscode/
 .idea/
 .DS_Store
+
+# Vendor documents: the maker's copyright, kept as local copies only.
+# The hardware notes name each one (rule 6 in CLAUDE.md).
+hardware/propulsion/Freewing_120A_ESC_Manual.pdf
+hardware/propulsion/Freewing_90mm8S_outline.jpg

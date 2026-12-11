@@ -18,19 +18,21 @@ itself by pointing and throttling its "engines", not with wings or propellers.
 | Item | Choice |
 |---|---|
 | Flight controller | [Pixhawk 6C Mini](../../hardware/flight_controllers/pixhawk_6c_mini.md), PX4 |
-| Lift | EDFs (count and size from the sizing study) |
+| Lift | One [Freewing 90 mm 8S EDF](../../hardware/propulsion/freewing_90mm_8s.md) |
+| Fan ESC | [Freewing 120 A ESC](../../hardware/propulsion/freewing_120a_esc.md), PWM throttle |
 | Steering | Jet vanes on servos in the fan exhaust |
-| Power | LiPo battery (size from the sizing study) |
+| Power | 8S LiPo from 2 × 4S in series (capacity from the sizing study) |
 | Safety | Hardware kill switch, tether for early flights |
 
+Parts list and mass budget: [`properties.md`](properties.md).
 All numbers live in [`vehicle.toml`](vehicle.toml); most are placeholders until
-the sizing study is done. Planned output use: ESCs on AUX 1–4 (DShot), vane
-servos on MAIN (PWM). The reasons are in `docs/px4_notes.md`, "Outputs on the
+the sizing study is done. Planned output use: the ESC on AUX 1 (PWM; this ESC
+has no DShot), vane servos on MAIN (PWM). The reasons are in `docs/px4_notes.md`, "Outputs on the
 6C Mini".
 
 ## Open questions
 
-- How many EDFs, and what size? (sizing study, `tools/`)
+- Keep the PWM ESC, or switch to a DShot ESC with RPM telemetry? (`plan.md`)
 - How many vanes per fan, and how much torque do they give?
 - Battery size for a useful hover time.
 - PX4 allocation for the vanes: see `docs/px4_notes.md`.

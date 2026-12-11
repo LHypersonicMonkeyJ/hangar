@@ -23,6 +23,7 @@ The tables below are our own summary of those sources.
 | Board power | 5 V into the **Power1** port from a power module ("brick") |
 | Servo rail | `VDD_SERVO` is an **input**, 0–36 V on the pinout. The board does not power servos; add a BEC. |
 | Connectors | JST GH 1.25 mm pitch, except where noted below |
+| Mass | 39.2 g (PX4 user guide, "Specifications") |
 
 ## Ports
 

@@ -55,11 +55,16 @@ Terms:
 - **Timer group**: outputs driven by one hardware timer share one protocol and
   one rate. AUX 1–4 must all be DShot or all be PWM; the same goes for AUX 5–6.
 
-Worked example for the lander with 4 EDFs: put the 4 ESCs on AUX 1–4 (one
+Worked example for a vehicle with 4 DShot ESCs: put them on AUX 1–4 (one
 group, DShot600). That leaves AUX 5–6 and MAIN 1–8, 10 outputs in total, for
-vane servos at 50 Hz PWM. With 2 vanes per fan the lander needs 8 servo
-outputs, which fits on MAIN alone. Up to 6 fans can use DShot; any more ESCs
-would have to use PWM on MAIN.
+servos at 50 Hz PWM. Up to 6 ESCs can use DShot; any more would have to use
+PWM on MAIN.
+
+The EDF lander as chosen (one fan, four vanes): its
+[Freewing 120 A ESC](../hardware/propulsion/freewing_120a_esc.md) takes PWM
+only, not DShot. It goes on AUX 1 anyway, so a DShot ESC can replace it later
+without rewiring. AUX 1–4 share a timer, so AUX 2–4 must then run PWM at the
+ESC's rate; the four vane servos go on MAIN 1–4 at 50 Hz instead.
 
 Check on the bench before wiring the ESCs:
 

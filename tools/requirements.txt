@@ -1,0 +1,5 @@
+# Python packages for tools/. Install with: pip install -r tools/requirements.txt
+numpy>=1.21
+scipy>=1.7                   # linprog with method="highs"
+pytest>=7
+tomli>=1.1; python_version < "3.11"   # tomllib is built in from 3.11

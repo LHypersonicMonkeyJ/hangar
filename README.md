@@ -20,7 +20,7 @@ Pixhawk 6C Mini running PX4.
 | `algorithms/` | Flight algorithms in plain C++17: math, navigation, guidance, control, modes. No PX4, Linux or heap dependency, so the same code runs in tests, in the sim and on the flight controller. |
 | `common/` | Code shared by vehicles that is not an algorithm: drivers, radio link, logging, PX4 adapters. |
 | `sim/` | Small 6-DOF simulator for developing algorithms before they fly. |
-| `tools/` | Python: sizing studies, log reading and plotting. |
+| `tools/` | Python: sizing studies, log reading and plotting. Engineering studies (first: controllability) in `tools/analysis/`. |
 | `hardware/` | Parts more than one vehicle may use: flight controllers, fans, ESCs, servos. Specs, pinouts and measured data. |
 | `vehicles/<name>/` | One folder per vehicle: `vehicle.toml` (all its numbers), wiring, parts list, notes, CAD. Start a new one by copying `vehicles/_template/`. |
 | `docs/` | Conventions (units, frames, quaternions) and PX4 notes. |
