@@ -111,6 +111,8 @@ Status: [x] done · [ ] to do · [~] in progress
     text copied.
 
   **Step 2: tool and inputs.** The study code, with nothing sized yet.
+  Detailed plan for 2b–2d, waiting for approval:
+  [`docs/plans/sizing_step2.md`](docs/plans/sizing_step2.md).
   - [x] 2a. `tools/requirements.txt`: `tomli` for Python < 3.11, `pytest`,
         plus `numpy` and `scipy` (landed with the controllability study,
         2026-12-09).
